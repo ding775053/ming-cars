@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">車輛示意圖片</title>
+  <desc id="desc">當線上車輛圖片無法載入時顯示的本機替代圖片</desc>
+  <rect width="1200" height="800" fill="#e7edf0"/>
+  <path d="M250 505h700l-48-137c-10-28-36-48-66-48H382c-30 0-56 20-66 48l-66 137Z" fill="#8ba0aa"/>
+  <path d="M360 365h205v105H315l45-105Zm275 0h190l60 105H635V365Z" fill="#d9e4e8"/>
+  <circle cx="385" cy="515" r="57" fill="#344954"/><circle cx="815" cy="515" r="57" fill="#344954"/>
+  <circle cx="385" cy="515" r="23" fill="#dce6e9"/><circle cx="815" cy="515" r="23" fill="#dce6e9"/>
+  <text x="600" y="640" text-anchor="middle" fill="#526873" font-family="Arial, sans-serif" font-size="30">MING CARS 車輛圖片暫時無法載入</text>
+</svg>

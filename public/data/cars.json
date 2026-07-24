@@ -1,0 +1,58 @@
+[
+  {
+    "id": "toyota-altis-2021",
+    "brand": "Toyota", "model": "Altis", "trim": "雅致版", "year": 2021, "price": 458000, "mileage": 63000, "fuel": "汽油", "transmission": "CVT 無段變速", "engine": "1.8L", "color": "珍珠白", "drivetrain": "前輪驅動", "bodyType": "房車", "status": "在庫中", "featured": true,
+    "coverImage": "https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?auto=format&fit=crop&w=1200&q=85",
+    "images": ["https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?auto=format&fit=crop&w=1600&q=85", "https://images.unsplash.com/photo-1619767886558-efdc259cde1a?auto=format&fit=crop&w=1600&q=85"],
+    "features": ["Toyota Safety Sense", "倒車影像", "定速巡航", "Apple CarPlay"], "description": "車況整潔、定期回原廠保養，適合日常通勤與家庭使用。內裝維持良好，配備實用完整。"
+  },
+  {
+    "id": "toyota-corolla-cross-2022",
+    "brand": "Toyota", "model": "Corolla Cross", "trim": "旗艦版", "year": 2022, "price": 738000, "mileage": 28000, "fuel": "汽油", "transmission": "CVT 無段變速", "engine": "1.8L", "color": "灰色", "drivetrain": "前輪驅動", "bodyType": "休旅車", "status": "在庫中", "featured": true,
+    "coverImage": "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=1200&q=85",
+    "images": ["https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=1600&q=85", "https://images.unsplash.com/photo-1551830820-330a71b99659?auto=format&fit=crop&w=1600&q=85"],
+    "features": ["全速域車距維持", "環景影像", "電動尾門", "盲點偵測"], "description": "熱門家庭休旅，低里程且車況漂亮，空間機能與主動安全配備兼具。"
+  },
+  {
+    "id": "honda-fit-2020",
+    "brand": "Honda", "model": "Fit", "trim": "S 版", "year": 2020, "price": 398000, "mileage": 51000, "fuel": "汽油", "transmission": "CVT 無段變速", "engine": "1.5L", "color": "藍色", "drivetrain": "前輪驅動", "bodyType": "掀背車", "status": "在庫中", "featured": false,
+    "coverImage": "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=1200&q=85",
+    "images": ["https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=1600&q=85", "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1600&q=85"],
+    "features": ["Honda Sensing", "多功能方向盤", "後座機能變化", "藍牙音響"], "description": "靈活好開的城市小車，停車便利、油耗表現好，適合首購與日常代步。"
+  },
+  {
+    "id": "honda-crv-2021",
+    "brand": "Honda", "model": "CR-V", "trim": "VTi-S", "year": 2021, "price": 828000, "mileage": 46000, "fuel": "汽油", "transmission": "CVT 無段變速", "engine": "1.5L Turbo", "color": "黑色", "drivetrain": "前輪驅動", "bodyType": "休旅車", "status": "預約中", "featured": true,
+    "coverImage": "https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=1200&q=85",
+    "images": ["https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=1600&q=85", "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=1600&q=85"],
+    "features": ["Honda Sensing", "全景天窗", "電動座椅", "Keyless"], "description": "空間寬敞、動力充沛的熱門休旅，目前已有客戶預約賞車，歡迎先來電確認。"
+  },
+  {
+    "id": "mazda-cx5-2019",
+    "brand": "Mazda", "model": "CX-5", "trim": "Signature AWD", "year": 2019, "price": 668000, "mileage": 72000, "fuel": "汽油", "transmission": "6 速自排", "engine": "2.5L", "color": "魂動紅", "drivetrain": "四輪驅動", "bodyType": "休旅車", "status": "在庫中", "featured": true,
+    "coverImage": "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1200&q=85",
+    "images": ["https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1600&q=85", "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1600&q=85"],
+    "features": ["BOSE 音響", "抬頭顯示器", "MRCC", "360 度環景"], "description": "質感與操控兼備，搭載四輪驅動與完整配備，適合喜愛駕馭感的車主。"
+  },
+  {
+    "id": "nissan-kicks-2022",
+    "brand": "Nissan", "model": "Kicks", "trim": "智行版", "year": 2022, "price": 598000, "mileage": 33000, "fuel": "汽油", "transmission": "CVT 無段變速", "engine": "1.5L", "color": "橘色", "drivetrain": "前輪驅動", "bodyType": "休旅車", "status": "在庫中", "featured": false,
+    "coverImage": "https://images.unsplash.com/photo-1553440569-bcc63803a83d?auto=format&fit=crop&w=1200&q=85",
+    "images": ["https://images.unsplash.com/photo-1553440569-bcc63803a83d?auto=format&fit=crop&w=1600&q=85", "https://images.unsplash.com/photo-1609521263047-f8f205293f24?auto=format&fit=crop&w=1600&q=85"],
+    "features": ["ProPILOT 輔助", "環景影像", "LED 頭燈", "智慧鑰匙"], "description": "年輕俐落的跨界休旅，車身靈活、配備豐富，市區與郊遊都合適。"
+  },
+  {
+    "id": "ford-focus-2020",
+    "brand": "Ford", "model": "Focus", "trim": "ST-Line", "year": 2020, "price": 528000, "mileage": 41000, "fuel": "汽油", "transmission": "8 速自排", "engine": "1.5L EcoBoost", "color": "白色", "drivetrain": "前輪驅動", "bodyType": "掀背車", "status": "已售出", "featured": false,
+    "coverImage": "https://images.unsplash.com/photo-1542362567-b07e54358753?auto=format&fit=crop&w=1200&q=85",
+    "images": ["https://images.unsplash.com/photo-1542362567-b07e54358753?auto=format&fit=crop&w=1600&q=85"],
+    "features": ["Co-Pilot360", "B&O 音響", "運動化套件", "自動停車"], "description": "操控靈活且配備完整的掀背車，本車已售出，資料保留作為展示範例。"
+  },
+  {
+    "id": "lexus-ux-2021",
+    "brand": "Lexus", "model": "UX", "trim": "250h", "year": 2021, "price": 988000, "mileage": 37000, "fuel": "油電混合", "transmission": "E-CVT", "engine": "2.0L Hybrid", "color": "鈦銀色", "drivetrain": "前輪驅動", "bodyType": "休旅車", "status": "在庫中", "featured": true,
+    "coverImage": "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=1200&q=85",
+    "images": ["https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=1600&q=85", "https://images.unsplash.com/photo-1563720223185-11003d516935?auto=format&fit=crop&w=1600&q=85"],
+    "features": ["LSS+ 安全系統", "Mark Levinson", "電動天窗", "真皮座椅"], "description": "兼具豪華質感與油電效率，內外觀維持優良，是城市移動的精緻選擇。"
+  }
+]

@@ -1,0 +1,40 @@
+/* 車輛卡片改為單一可聚焦連結，避免巢狀互動元件。 */
+.car-card {
+  transition: box-shadow .2s, transform .2s;
+}
+
+.car-card-link {
+  display: block;
+  height: 100%;
+  cursor: pointer;
+}
+
+.car-card:hover,
+.car-card:focus-within {
+  box-shadow: 0 9px 24px #20344212;
+  transform: translateY(-2px);
+}
+
+.car-card-link:focus-visible {
+  outline: 3px solid #4d84a8;
+  outline-offset: 3px;
+}
+
+.card-bottom {
+  display: block;
+}
+
+/* 移除排序欄位後，桌面篩選列使用五欄，不保留空白格。 */
+.filter-grid {
+  grid-template-columns: 2fr 1fr 1fr 1fr auto;
+}
+
+@media (max-width: 900px) {
+  .filter-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .search-field {
+    grid-column: span 2;
+  }
+}
